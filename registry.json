@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-24T22:35:00Z",
+  "updated_at": "2026-12-18T21:14:28Z",
   "packages": [
     {
       "name": "agent_memory",
@@ -787,15 +787,77 @@
       "category": "package",
       "descriptor": {
         "entitlements": {
+          "settings_read": [
+            "brand_lab_model",
+            "fal_api_key",
+            "gemini_api_key",
+            "google_api_key",
+            "google_image_model",
+            "grok_api_key",
+            "openai_api_key",
+            "openai_image_model",
+            "recraft_api_key",
+            "recraft_default_model"
+          ],
           "network": [
             "api.openai.com",
             "api.x.ai",
-            "generativelanguage.googleapis.com",
+            "external.recraft.ai",
             "fal.run",
-            "configured:website"
+            "generativelanguage.googleapis.com"
           ],
-          "storage_mb": 250
+          "sends": [
+            {
+              "classes": [
+                "prompts"
+              ],
+              "purpose": "With a Gemini key set: the image prompts for your logo and imagery.",
+              "to": "generativelanguage.googleapis.com"
+            },
+            {
+              "classes": [
+                "prompts"
+              ],
+              "purpose": "With an OpenAI key set: the image prompts for mockups and imagery.",
+              "to": "api.openai.com"
+            },
+            {
+              "classes": [
+                "prompts"
+              ],
+              "purpose": "With a Grok key set: the image prompts for imagery.",
+              "to": "api.x.ai"
+            },
+            {
+              "classes": [
+                "prompts"
+              ],
+              "purpose": "With a fal.ai key set: the image prompts for logos and photography.",
+              "to": "fal.run"
+            },
+            {
+              "classes": [
+                "prompts"
+              ],
+              "purpose": "With a Recraft key set: logo prompts, for vector marks.",
+              "to": "external.recraft.ai"
+            }
+          ],
+          "inference": {
+            "classes": [
+              "prompts"
+            ],
+            "purpose": "writing your brand: the intake answers you give go to the model that writes the brand's strategy, voice, palette and copy"
+          }
         }
+      },
+      "hosted": {
+        "pkgname": "leo-brand-lab",
+        "version": "1.4.0-1",
+        "arch": "x86_64",
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-brand-lab-1.4.0-1-x86_64.pkg.tar.zst",
+        "sha256": "23a72de820cffaca8edef068b2bfdc9d8b20c80065c7618011f33c00b53611f1",
+        "size_bytes": 6786911
       }
     },
     {
