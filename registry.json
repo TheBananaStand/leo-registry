@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-18T21:14:28Z",
+  "updated_at": "2026-12-22T18:38:52Z",
   "packages": [
     {
       "name": "agent_memory",
@@ -1876,29 +1876,61 @@
     {
       "name": "desk",
       "label": "Desk",
-      "description": "Standing analysis of anything Leo already holds — build a desk out of beats and it reports what changed.",
+      "description": "A room of agents that work on what Leo already holds — ask one a question, or set it up to take in work and send it on.",
       "icon": "chart.line.uptrend.xyaxis",
-      "version": "1.4.0",
+      "version": "2.0.0",
       "category": "core",
       "descriptor": {
         "entitlements": {
+          "settings_read": [
+            "desk_agent_work",
+            "oauth_public_base_url",
+            "tunnel_hostname"
+          ],
+          "sends": [
+            {
+              "classes": [
+                "prompts",
+                "financial"
+              ],
+              "purpose": "When you ask a desk agent a question, the question, the agent's instructions and lessons, its tables' column names, and the first rows of each query it runs go to the model that answers. The full result is computed and drawn locally and is never sent. An agent set up to work also shows the model each item it is handed — an email, a webhook delivery — and what the tools it was given answer.",
+              "to": "the model provider this hub routes inference to"
+            },
+            {
+              "classes": [
+                "prompts",
+                "financial"
+              ],
+              "purpose": "An agent you set up to send its finished work to a web address POSTs each finished item there as JSON: the structured result, its summary and notes, and the trail of every agent that worked it. Nothing is sent until you type an address into that agent's setup.",
+              "to": "a web address you give an agent"
+            }
+          ],
           "graph_scopes": [
-            "conversations:read",
-            "conversations:write",
+            "surfaces:refresh",
             "finance:read",
             "knowledge:read",
-            "gallery:read"
-          ]
+            "gallery:read",
+            "hub_tools:read",
+            "hub_tools:invoke"
+          ],
+          "inference": {
+            "classes": [
+              "prompts",
+              "financial"
+            ],
+            "purpose": "letting a desk's agents answer your questions: an agent is shown its tables' column names and the first rows of the queries it writes, so it can work out what to compute in the local warehouse"
+          }
         }
       },
       "hosted": {
         "pkgname": "leo-desk",
-        "version": "1.4.0-1",
+        "version": "2.0.0-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-desk-1.4.0-1-x86_64.pkg.tar.zst",
-        "sha256": "0629961c7028d9202ab3d81e49f3e17bf0f691866d2a850761f7ebf4d5f1e57f",
-        "size_bytes": 6732198
-      }
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-desk-2.0.0-1-x86_64.pkg.tar.zst",
+        "sha256": "22db30a2299ca2f24b8ecf6589b6aecff83bbd7f08ee37393b631268767d25ef",
+        "size_bytes": 7991897
+      },
+      "homepage": "https://github.com/TheBananaStand/leo-desk"
     },
     {
       "name": "notes",
