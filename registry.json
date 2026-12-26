@@ -4628,6 +4628,57 @@
           "rev": "6d4d1f1bc9771c2e597d9ecf35ac577012fa83a0"
         }
       }
+    },
+    {
+      "name": "maker",
+      "label": "Maker",
+      "description": "Design, preview, slice and print 3D models on the printers around your home.",
+      "icon": "cube.transparent",
+      "version": "2.0.0",
+      "category": "package",
+      "descriptor": {
+        "entitlements": {
+          "inference": {
+            "classes": [
+              "prompts"
+            ],
+            "purpose": "Your description of a model is sent to the configured model, which writes the OpenSCAD source that builds it."
+          },
+          "network": [
+            "queue.fal.run"
+          ],
+          "sends": [
+            {
+              "classes": [
+                "files"
+              ],
+              "purpose": "Sliced model files are uploaded to the printer on your LAN so it can print them.",
+              "to": "3D printers on your local network"
+            },
+            {
+              "classes": [
+                "prompts"
+              ],
+              "purpose": "With a fal.ai key set, your description of a sculpted model is sent to fal.ai, which has it made.",
+              "to": "queue.fal.run"
+            }
+          ],
+          "settings_read": [
+            "maker_design_model",
+            "maker_fal_key",
+            "maker_scan_subnet"
+          ]
+        }
+      },
+      "hosted": {
+        "pkgname": "leo-maker",
+        "version": "2.0.0-1",
+        "arch": "x86_64",
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-maker-2.0.0-1-x86_64.pkg.tar.zst",
+        "sha256": "b8f90d8c81c24351f5ecec1ae904190731b57e74e0c59c7d224cb6ef1295cd65",
+        "size_bytes": 7288167
+      },
+      "homepage": "https://github.com/TheBananaStand/leo-maker"
     }
   ]
 }
