@@ -1834,7 +1834,7 @@
       "label": "Studio",
       "description": "Make things from a brief, and keep what each one was made from.",
       "icon": "photo.stack",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "category": "core",
       "descriptor": {
         "entitlements": {
@@ -1874,11 +1874,11 @@
       },
       "hosted": {
         "pkgname": "leo-studio",
-        "version": "2.0.0-1",
+        "version": "2.1.0-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-studio-2.0.0-1-x86_64.pkg.tar.zst",
-        "sha256": "4125fc9fb928e693978db7dd1a634bd23e8f0fb881a5a6fcba9d18d041c49f30",
-        "size_bytes": 10076181
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-studio-2.1.0-1-x86_64.pkg.tar.zst",
+        "sha256": "d80662b44ef3d7abd2e96d0ff09ff17532b821ac3de94cc3b0898a818cd77bec",
+        "size_bytes": 10174023
       },
       "homepage": "https://github.com/TheBananaStand/leo-studio"
     },
