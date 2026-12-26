@@ -1832,19 +1832,25 @@
     {
       "name": "studio",
       "label": "Studio",
-      "description": "Everything you've made, and what each thing was made from.",
+      "description": "Make things from a brief, and keep what each one was made from.",
       "icon": "photo.stack",
-      "version": "1.4.0",
+      "version": "2.0.0",
       "category": "core",
       "descriptor": {
         "entitlements": {
-          "settings_read": [
-            "fal_api_key",
-            "model",
-            "model_catalog",
-            "provider",
-            "studio_model"
+          "graph_scopes": [
+            "gallery:read",
+            "gallery:write",
+            "knowledge:file-own",
+            "images:generate",
+            "media:write"
           ],
+          "inference": {
+            "classes": [
+              "prompts"
+            ],
+            "purpose": "drawing a vector picture from a description: the words you type go to the model that writes the drawing"
+          },
           "network": [
             "fal.run"
           ],
@@ -1857,21 +1863,24 @@
               "to": "fal.run"
             }
           ],
-          "graph_scopes": [
-            "gallery:read",
-            "gallery:write",
-            "knowledge:file-own"
+          "settings_read": [
+            "fal_api_key",
+            "model",
+            "model_catalog",
+            "provider",
+            "studio_model"
           ]
         }
       },
       "hosted": {
         "pkgname": "leo-studio",
-        "version": "1.4.0-1",
+        "version": "2.0.0-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-studio-1.4.0-1-x86_64.pkg.tar.zst",
-        "sha256": "41eedcc0fe8ed86687538b1622dcf1384b4e48c1926545552c79a59972a2f429",
-        "size_bytes": 10541729
-      }
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-studio-2.0.0-1-x86_64.pkg.tar.zst",
+        "sha256": "4125fc9fb928e693978db7dd1a634bd23e8f0fb881a5a6fcba9d18d041c49f30",
+        "size_bytes": 10076181
+      },
+      "homepage": "https://github.com/TheBananaStand/leo-studio"
     },
     {
       "name": "desk",
