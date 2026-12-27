@@ -508,7 +508,7 @@
       "label": "News",
       "description": "Browse news articles and manage news sources.",
       "icon": "newspaper",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "category": "core",
       "descriptor": {
         "entitlements": {
@@ -551,12 +551,13 @@
       },
       "hosted": {
         "pkgname": "leo-news",
-        "version": "1.4.0-1",
+        "version": "2.0.0-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-news-1.4.0-1-x86_64.pkg.tar.zst",
-        "sha256": "16843a08d59bb0b584bfb81336cf391e24c2dc8162559a789fcc000408b23c67",
-        "size_bytes": 6213292
-      }
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-news-2.0.0-1-x86_64.pkg.tar.zst",
+        "sha256": "d242ee9454994209675ba9225f099c8477491ec156940e80b003eb92d09dea9e",
+        "size_bytes": 6896900
+      },
+      "homepage": "https://github.com/TheBananaStand/leo-news"
     },
     {
       "name": "projects",
