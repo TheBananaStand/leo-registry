@@ -2739,14 +2739,14 @@
       "icon_url": "https://leo-registry.pages.dev/icons/transcript-mcp.png?v=d9a74e7b9f75f40a",
       "version": "1.0.0",
       "author": "TheBananaStand",
-      "homepage": "https://github.com/TheBananaStand/leo-transcript",
+      "homepage": "https://github.com/TheBananaStand/leo-transcript-old",
       "category": "package",
       "mcp": {
         "transport": "stdio",
         "command": "npx",
         "args": [
           "-y",
-          "https://github.com/TheBananaStand/leo-transcript/archive/2e2cd82eddd7823a9b6f7814152fc5cc1c7b05d0.tar.gz"
+          "https://github.com/TheBananaStand/leo-transcript-old/archive/2e2cd82eddd7823a9b6f7814152fc5cc1c7b05d0.tar.gz"
         ]
       },
       "descriptor": {
