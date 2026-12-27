@@ -739,7 +739,7 @@
       "label": "Web Search",
       "description": "Search the web via Tavily.",
       "icon": "magnifying-glass",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "category": "core",
       "descriptor": {
         "entitlements": {
@@ -762,12 +762,13 @@
       },
       "hosted": {
         "pkgname": "leo-web-search",
-        "version": "1.4.0-1",
+        "version": "2.0.0-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-web-search-1.4.0-1-x86_64.pkg.tar.zst",
-        "sha256": "5d858f3c9d33d37618ffb3086a065d225c080664cb2482f2122f4b0d693df86d",
-        "size_bytes": 5524989
-      }
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-web-search-2.0.0-1-x86_64.pkg.tar.zst",
+        "sha256": "806dd433dae7ae338c12b6c1251351de067c4006ab88ec305bcb61bbc586c551",
+        "size_bytes": 6154117
+      },
+      "homepage": "https://github.com/TheBananaStand/leo-web-search"
     },
     {
       "name": "windows",
