@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-27T06:57:21Z",
+  "updated_at": "2026-12-27T07:23:16Z",
   "packages": [
     {
       "name": "agent_memory",
@@ -98,7 +98,7 @@
       "label": "Costs",
       "description": "View LLM usage costs and token consumption.",
       "icon": "currency-dollar",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "category": "core",
       "descriptor": {
         "entitlements": {
@@ -120,11 +120,11 @@
       },
       "hosted": {
         "pkgname": "leo-costs",
-        "version": "1.4.0-1",
+        "version": "2.0.0-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-costs-1.4.0-1-x86_64.pkg.tar.zst",
-        "sha256": "16f67583e83ed2e58acf27a4aed2f43c74c07437e95d8ee9b5b8ccf999bf2dc7",
-        "size_bytes": 5808162
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-costs-2.0.0-1-x86_64.pkg.tar.zst",
+        "sha256": "fbbda0e6a1b4979abf6b82a166e61d3ee23eee0fd942df2e915c55dee96322de",
+        "size_bytes": 6325658
       }
     },
     {
