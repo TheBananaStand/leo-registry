@@ -1752,7 +1752,7 @@
       "label": "Sites",
       "description": "Build real websites — from a description, from markdown — as plain HTML or a Next.js, Astro or Gatsby project, published to Vercel or Netlify.",
       "icon": "globe",
-      "version": "1.4.0",
+      "version": "2.0.0",
       "category": "core",
       "descriptor": {
         "entitlements": {
@@ -1776,6 +1776,14 @@
             "api.vercel.com"
           ],
           "sends": [
+            {
+              "classes": [
+                "prompts",
+                "files"
+              ],
+              "purpose": "Designing a site sends the model your brief, the site's current pages and style notes, the linked brand's wording, what a source site publishes, and the passages of your knowledge base and documents that bear on the brief — so the site is written from your own facts.",
+              "to": "the model provider this hub routes inference to"
+            },
             {
               "classes": [
                 "search_queries"
@@ -1816,18 +1824,27 @@
             "knowledge:read",
             "people:read",
             "notifications:write",
-            "calendar:write"
-          ]
+            "calendar:write",
+            "hub_tools:invoke:brand-lab"
+          ],
+          "inference": {
+            "classes": [
+              "prompts",
+              "files"
+            ],
+            "purpose": "designing your sites: the brief you write, the site's pages and style notes, and the passages of your knowledge base and documents that bear on it go to the model that writes the pages"
+          }
         }
       },
       "hosted": {
         "pkgname": "leo-sites",
-        "version": "1.4.0-1",
+        "version": "2.0.0-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-sites-1.4.0-1-x86_64.pkg.tar.zst",
-        "sha256": "e56494256412f70bcf74c03d20908d3d37e62ad65e05678eaf350d74a15b8b82",
-        "size_bytes": 7975872
-      }
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-sites-2.0.0-1-x86_64.pkg.tar.zst",
+        "sha256": "468f8935c13a5040696ff2d05a3ec8334811664fadc163225e0cad4a9ad54b45",
+        "size_bytes": 10853284
+      },
+      "homepage": "https://github.com/TheBananaStand/leo-sites"
     },
     {
       "name": "studio",
