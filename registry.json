@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-27T10:03:36Z",
+  "updated_at": "2026-12-27T10:07:55Z",
   "packages": [
     {
       "name": "agent_memory",
@@ -2234,7 +2234,7 @@
       "label": "Documents",
       "description": "A word processor and your PDF library, with Sheets (a spreadsheet) alongside it.",
       "icon": "document-text",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "category": "core",
       "descriptor": {
         "entitlements": {
@@ -2251,11 +2251,11 @@
       },
       "hosted": {
         "pkgname": "leo-office",
-        "version": "2.0.0-1",
+        "version": "2.0.1-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-office-2.0.0-1-x86_64.pkg.tar.zst",
-        "sha256": "e590111ba9e45493b845ed4ec8a9111aa7fddb5f8b67655ce4dbccbf313b2e72",
-        "size_bytes": 10127918
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-office-2.0.1-1-x86_64.pkg.tar.zst",
+        "sha256": "aaac0780df61febeb49d7ca233204b17181e53931eff11dcee29eda7f5aefeee",
+        "size_bytes": 10123080
       }
     },
     {
