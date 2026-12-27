@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-27T06:52:31Z",
+  "updated_at": "2026-12-27T06:57:21Z",
   "packages": [
     {
       "name": "agent_memory",
@@ -1115,7 +1115,7 @@
       "label": "OpenAI",
       "description": "Image generation, text-to-speech, embeddings, and GPT chat via OpenAI API.",
       "icon": "sparkles",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "category": "package",
       "descriptor": {
         "entitlements": {
@@ -1147,11 +1147,11 @@
       },
       "hosted": {
         "pkgname": "leo-openai",
-        "version": "1.4.0-1",
+        "version": "2.0.0-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-openai-1.4.0-1-x86_64.pkg.tar.zst",
-        "sha256": "3cc354f522003fe05390337c5eb47e73ac54fe9eb0f1b10a8150a193548f63c0",
-        "size_bytes": 5724158
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-openai-2.0.0-1-x86_64.pkg.tar.zst",
+        "sha256": "c4066f3285b02902a7f7610941f87f8ce054e8499fe2657e0f2e792d65327b09",
+        "size_bytes": 6259422
       }
     },
     {
