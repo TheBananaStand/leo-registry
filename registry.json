@@ -2402,7 +2402,7 @@
       "label": "Research",
       "description": "Deep research with a ledger of what is given, found and assumed — the front door to Leo's background research runs.",
       "icon": "text.magnifyingglass",
-      "version": "1.4.0",
+      "version": "2.0.0",
       "category": "core",
       "descriptor": {
         "entitlements": {
@@ -2419,12 +2419,13 @@
       },
       "hosted": {
         "pkgname": "leo-research",
-        "version": "1.4.0-1",
+        "version": "2.0.0-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-research-1.4.0-1-x86_64.pkg.tar.zst",
-        "sha256": "5397d00b1a05d1555154c719a509d29ea7e19534ee502f234f5b56681d0365f3",
-        "size_bytes": 5909422
-      }
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-research-2.0.0-1-x86_64.pkg.tar.zst",
+        "sha256": "d861fb21db3b593609b70939f6c8d59fc8fb9f5d6cb660974b94781df6132161",
+        "size_bytes": 6579372
+      },
+      "homepage": "https://github.com/TheBananaStand/leo-research"
     },
     {
       "name": "flow",
