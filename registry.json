@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-22T18:38:52Z",
+  "updated_at": "2026-12-27T02:36:22Z",
   "packages": [
     {
       "name": "agent_memory",
@@ -284,7 +284,7 @@
       "label": "Fetch Image",
       "description": "Fetch images from URLs and save them locally.",
       "icon": "photo",
-      "version": "1.0.0",
+      "version": "2.0.1",
       "category": "core",
       "descriptor": {
         "entitlements": {
@@ -295,11 +295,11 @@
       },
       "hosted": {
         "pkgname": "leo-fetch-image",
-        "version": "1.4.0-1",
+        "version": "2.0.1-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-fetch-image-1.4.0-1-x86_64.pkg.tar.zst",
-        "sha256": "7c21b31c8bd102143567b5f25a6b51e44715ae1d9c2d63600f2bae56d8f1678c",
-        "size_bytes": 5470935
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-fetch-image-2.0.1-1-x86_64.pkg.tar.zst",
+        "sha256": "e95053b7d65e8deff8f127c5926e3e46ea3392811278fd52122609c44cc2f30e",
+        "size_bytes": 6117695
       }
     },
     {
@@ -670,7 +670,7 @@
       "label": "User Locations",
       "description": "Track and display user locations on the map.",
       "icon": "map-pin",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "category": "core",
       "descriptor": {
         "entitlements": {
@@ -682,11 +682,11 @@
       },
       "hosted": {
         "pkgname": "leo-user-locations",
-        "version": "1.4.0-1",
+        "version": "2.0.0-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-user-locations-1.4.0-1-x86_64.pkg.tar.zst",
-        "sha256": "7d820044308cd20a741cbf0445eab711aec4c068dda4cdfcde2be11fe25eefbc",
-        "size_bytes": 5568251
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-user-locations-2.0.0-1-x86_64.pkg.tar.zst",
+        "sha256": "0cb75972d2e55bc72cf1cf995835103631d2b3083cf0718cdf6139e9fa828883",
+        "size_bytes": 6133567
       }
     },
     {
@@ -722,16 +722,16 @@
       "label": "Web Fetch",
       "description": "Fetch web pages and extract readable text content.",
       "icon": "globe-alt",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "category": "core",
       "descriptor": {},
       "hosted": {
         "pkgname": "leo-web-fetch",
-        "version": "1.4.0-1",
+        "version": "2.0.0-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-web-fetch-1.4.0-1-x86_64.pkg.tar.zst",
-        "sha256": "2a3b1a1ed6627f4f263f74d9bb66f94a872c9e739b8f92247de1ae34cdf98d89",
-        "size_bytes": 5782098
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-web-fetch-2.0.0-1-x86_64.pkg.tar.zst",
+        "sha256": "8571ae3992575ed571777710b842ca35ffa2eb5e0b9d09cc3863c92630e68b38",
+        "size_bytes": 6374710
       }
     },
     {
@@ -2020,16 +2020,16 @@
       "label": "Canvas",
       "description": "Draw vector graphics — render LVG documents to PNG or SVG.",
       "icon": "paint-brush",
-      "version": "1.4.0",
+      "version": "2.0.0",
       "category": "core",
       "descriptor": {},
       "hosted": {
         "pkgname": "leo-canvas",
-        "version": "1.4.0-1",
+        "version": "2.0.0-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-canvas-1.4.0-1-x86_64.pkg.tar.zst",
-        "sha256": "4e1be93ab17290175acd7cb7ebf01390e034f40ca710d7a83ec601e864e5073a",
-        "size_bytes": 6491555
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-canvas-2.0.0-1-x86_64.pkg.tar.zst",
+        "sha256": "f1fd754e2c06804dd1a7d1c9d10d26163d27d6fc17bc947e2b514ab90bc91a11",
+        "size_bytes": 7003301
       }
     },
     {
@@ -2083,16 +2083,16 @@
       "label": "Shortcuts",
       "description": "Put any Leo section on your iPhone home screen as its own icon.",
       "icon": "apps.iphone",
-      "version": "1.4.0",
+      "version": "2.0.0",
       "category": "package",
       "descriptor": {},
       "hosted": {
         "pkgname": "leo-shortcuts",
-        "version": "1.4.0-1",
+        "version": "2.0.0-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-shortcuts-1.4.0-1-x86_64.pkg.tar.zst",
-        "sha256": "e3235ac09e766e7951c283fec3af416d2e6f1dd7ef559fc4d4d1c0541562dbb8",
-        "size_bytes": 5498766
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-shortcuts-2.0.0-1-x86_64.pkg.tar.zst",
+        "sha256": "2dac2636104c86528418d92368bcc6096972f023723242643fbc07573299755a",
+        "size_bytes": 6115589
       }
     },
     {
