@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-27T02:36:22Z",
+  "updated_at": "2026-12-27T03:42:02Z",
   "packages": [
     {
       "name": "agent_memory",
@@ -783,7 +783,7 @@
       "label": "Brand Lab",
       "description": "Turn a few answers into a full, beautiful brand identity.",
       "icon": "paint-brush",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "category": "package",
       "descriptor": {
         "entitlements": {
@@ -853,11 +853,11 @@
       },
       "hosted": {
         "pkgname": "leo-brand-lab",
-        "version": "1.4.0-1",
+        "version": "2.0.0-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-brand-lab-1.4.0-1-x86_64.pkg.tar.zst",
-        "sha256": "23a72de820cffaca8edef068b2bfdc9d8b20c80065c7618011f33c00b53611f1",
-        "size_bytes": 6786911
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-brand-lab-2.0.0-1-x86_64.pkg.tar.zst",
+        "sha256": "caa6c2040365f912765843a74e27d22b3ad031674b2e498f180d3c6f5a56be3e",
+        "size_bytes": 6617485
       }
     },
     {
@@ -926,7 +926,7 @@
       "label": "Gemini",
       "description": "Google Gemini AI integration for chat and reasoning.",
       "icon": "sparkles",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "category": "package",
       "descriptor": {
         "entitlements": {
@@ -955,11 +955,11 @@
       },
       "hosted": {
         "pkgname": "leo-gemini",
-        "version": "1.4.0-1",
+        "version": "2.0.0-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-gemini-1.4.0-1-x86_64.pkg.tar.zst",
-        "sha256": "cf926b1a3c2631061b80a32dc8e0605ab83446389155d57f509bd8d977dca40c",
-        "size_bytes": 5594209
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-gemini-2.0.0-1-x86_64.pkg.tar.zst",
+        "sha256": "5a70f90f02df6d5b600b6b5ee577ada589e49718491cadc227c6523f13d187bd",
+        "size_bytes": 6137078
       }
     },
     {
@@ -1007,7 +1007,7 @@
       "label": "Grok",
       "description": "xAI Grok integration for chat, web search, and image generation.",
       "icon": "zap",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "category": "package",
       "descriptor": {
         "entitlements": {
@@ -1035,11 +1035,11 @@
       },
       "hosted": {
         "pkgname": "leo-grok",
-        "version": "1.4.0-1",
+        "version": "2.0.0-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-grok-1.4.0-1-x86_64.pkg.tar.zst",
-        "sha256": "d6e7f59e201adf23ab32693adddda2f24d66cae301c555ed3a09c83da12f7935",
-        "size_bytes": 5611439
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-grok-2.0.0-1-x86_64.pkg.tar.zst",
+        "sha256": "c73928bc6452251d63d838722ff31303ded97be4246e7da17f5f4be8d21f90df",
+        "size_bytes": 6154655
       }
     },
     {
@@ -2038,7 +2038,7 @@
       "label": "GitHub",
       "description": "Your GitHub account in Leo: repos, issues, pull requests and notifications.",
       "icon": "chevron.left.forwardslash.chevron.right",
-      "version": "1.4.0",
+      "version": "2.0.0",
       "category": "package",
       "descriptor": {
         "entitlements": {
@@ -2067,16 +2067,22 @@
               "purpose": "Exchanges the authorization code for your account's token when you press Connect. Nothing else goes here.",
               "to": "github.com"
             }
+          ],
+          "graph_scopes": [
+            "oauth:exchange"
+          ],
+          "oauth_tokens": [
+            "github"
           ]
         }
       },
       "hosted": {
         "pkgname": "leo-github",
-        "version": "1.4.0-1",
+        "version": "2.0.0-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-github-1.4.0-1-x86_64.pkg.tar.zst",
-        "sha256": "ecc521e8a75ee0ebf149aafe4dad7059504120381377608fa7bb1a9fa912f352",
-        "size_bytes": 5782563
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-github-2.0.0-1-x86_64.pkg.tar.zst",
+        "sha256": "7328f4f0aa07ece2857d5044e478ad419b7edcfadb7f7309b66e9d04174dc3b3",
+        "size_bytes": 6315029
       }
     },
     {
