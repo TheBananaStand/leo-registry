@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-27T09:22:16Z",
+  "updated_at": "2026-12-27T10:03:36Z",
   "packages": [
     {
       "name": "agent_memory",
@@ -1963,7 +1963,7 @@
       "label": "Notes",
       "description": "Fast, private note-taking — great on the desktop, Apple Pencil on iPad.",
       "icon": "note.text",
-      "version": "1.4.0",
+      "version": "2.0.0",
       "category": "core",
       "descriptor": {
         "entitlements": {
@@ -1979,11 +1979,11 @@
       },
       "hosted": {
         "pkgname": "leo-notes",
-        "version": "1.4.0-1",
+        "version": "2.0.0-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-notes-1.4.0-1-x86_64.pkg.tar.zst",
-        "sha256": "8b945076224234fdeecbde0b5364a0770eb877cd90c93d4570d4f8df1b5bda41",
-        "size_bytes": 6383634
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-notes-2.0.0-1-x86_64.pkg.tar.zst",
+        "sha256": "40c59ebce34f40932bb770c4a58b14050c1d5b2528f1c538c186bf00f81075c8",
+        "size_bytes": 7078302
       }
     },
     {
@@ -2234,7 +2234,7 @@
       "label": "Documents",
       "description": "A word processor and your PDF library, with Sheets (a spreadsheet) alongside it.",
       "icon": "document-text",
-      "version": "1.4.0",
+      "version": "2.0.0",
       "category": "core",
       "descriptor": {
         "entitlements": {
@@ -2244,17 +2244,18 @@
           ],
           "graph_scopes": [
             "people:read",
-            "vectors:write"
+            "vectors:write",
+            "oauth:exchange"
           ]
         }
       },
       "hosted": {
         "pkgname": "leo-office",
-        "version": "1.4.0-1",
+        "version": "2.0.0-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-office-1.4.0-1-x86_64.pkg.tar.zst",
-        "sha256": "e9cb2ca80c4079a4d38b197d90e2f5270234c6aee812eb4856ca36d104d099b3",
-        "size_bytes": 10826227
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-office-2.0.0-1-x86_64.pkg.tar.zst",
+        "sha256": "e590111ba9e45493b845ed4ec8a9111aa7fddb5f8b67655ce4dbccbf313b2e72",
+        "size_bytes": 10127918
       }
     },
     {
