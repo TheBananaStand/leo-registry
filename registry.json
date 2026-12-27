@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-27T07:59:53Z",
+  "updated_at": "2026-12-27T08:13:10Z",
   "packages": [
     {
       "name": "agent_memory",
@@ -654,16 +654,16 @@
       "label": "Tasks",
       "description": "Manage background research tasks.",
       "icon": "clipboard-document-list",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "category": "core",
       "descriptor": {},
       "hosted": {
         "pkgname": "leo-tasks",
-        "version": "1.4.0-1",
+        "version": "2.0.0-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-tasks-1.4.0-1-x86_64.pkg.tar.zst",
-        "sha256": "111b38543214cbcdacc84495f78a8f5439a1c01fa2b8c0e9e1d95b25152601ca",
-        "size_bytes": 5706928
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-tasks-2.0.0-1-x86_64.pkg.tar.zst",
+        "sha256": "8c3af6397df8f3563ec168f62e1ee0ab228a441fc0646c0412aff42032fd4430",
+        "size_bytes": 6386222
       }
     },
     {
