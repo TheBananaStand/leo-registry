@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-27T07:23:16Z",
+  "updated_at": "2026-12-27T07:45:32Z",
   "packages": [
     {
       "name": "agent_memory",
@@ -2211,7 +2211,7 @@
       "label": "Platform",
       "description": "Core platform primitives: open native windows and send push notifications.",
       "icon": "layout",
-      "version": "1.4.0",
+      "version": "2.0.0",
       "category": "core",
       "descriptor": {
         "entitlements": {
@@ -2226,11 +2226,11 @@
       },
       "hosted": {
         "pkgname": "leo-platform",
-        "version": "1.4.0-1",
+        "version": "2.0.0-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-platform-1.4.0-1-x86_64.pkg.tar.zst",
-        "sha256": "ee837475d389640daadeeafe42db4374b6b22312cc91e51ce413bb18fc0594c9",
-        "size_bytes": 6060419
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-platform-2.0.0-1-x86_64.pkg.tar.zst",
+        "sha256": "f56c3ca04fe33f3037c50a35790d2ff7c77a4a4bbd8398e9020b51a66ff0dd00",
+        "size_bytes": 6065881
       }
     },
     {
