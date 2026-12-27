@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-27T10:07:55Z",
+  "updated_at": "2026-12-27T10:19:06Z",
   "packages": [
     {
       "name": "agent_memory",
@@ -1963,7 +1963,7 @@
       "label": "Notes",
       "description": "Fast, private note-taking — great on the desktop, Apple Pencil on iPad.",
       "icon": "note.text",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "category": "core",
       "descriptor": {
         "entitlements": {
@@ -1974,16 +1974,22 @@
           ],
           "graph_scopes": [
             "people:read"
-          ]
+          ],
+          "inference": {
+            "classes": [
+              "prompts"
+            ],
+            "purpose": "writing help in a note, when you ask for it: the words you selected, or the note so far when you ask it to continue, go to the model that writes them"
+          }
         }
       },
       "hosted": {
         "pkgname": "leo-notes",
-        "version": "2.0.0-1",
+        "version": "2.0.1-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-notes-2.0.0-1-x86_64.pkg.tar.zst",
-        "sha256": "40c59ebce34f40932bb770c4a58b14050c1d5b2528f1c538c186bf00f81075c8",
-        "size_bytes": 7078302
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-notes-2.0.1-1-x86_64.pkg.tar.zst",
+        "sha256": "4eb39448a37ece1d3ca741ea3cb0b6e0a0a8fccf297f09fb22093f42c7a1b7e3",
+        "size_bytes": 7076787
       }
     },
     {
@@ -2234,7 +2240,7 @@
       "label": "Documents",
       "description": "A word processor and your PDF library, with Sheets (a spreadsheet) alongside it.",
       "icon": "document-text",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "category": "core",
       "descriptor": {
         "entitlements": {
@@ -2246,16 +2252,22 @@
             "people:read",
             "vectors:write",
             "oauth:exchange"
-          ]
+          ],
+          "inference": {
+            "classes": [
+              "prompts"
+            ],
+            "purpose": "writing help in Documents and Sheets: the words you selected, the document so far when it continues your text or suggests the next items of a list, or the sheet you ask about go to the model that writes them"
+          }
         }
       },
       "hosted": {
         "pkgname": "leo-office",
-        "version": "2.0.1-1",
+        "version": "2.0.2-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-office-2.0.1-1-x86_64.pkg.tar.zst",
-        "sha256": "aaac0780df61febeb49d7ca233204b17181e53931eff11dcee29eda7f5aefeee",
-        "size_bytes": 10123080
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-office-2.0.2-1-x86_64.pkg.tar.zst",
+        "sha256": "5d496337ea68c2077c942e2e126790437d7cb29938f7be3de6544580be8dcbe0",
+        "size_bytes": 10133080
       }
     },
     {
@@ -2263,7 +2275,7 @@
       "label": "Books & Audiobooks",
       "description": "Log what you read and listen to, rate it, and get taste-aware suggestions.",
       "icon": "book-open",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "category": "core",
       "descriptor": {
         "entitlements": {
@@ -2281,16 +2293,22 @@
               "purpose": "Only with suggestions on: each title and author the model proposes is looked up to confirm the book exists and to find its cover. Your own shelf, ratings and notes never leave the box.",
               "to": "openlibrary.org"
             }
-          ]
+          ],
+          "inference": {
+            "classes": [
+              "prompts"
+            ],
+            "purpose": "suggesting your next read or listen: the titles and authors on your shelves, your ratings, and your own notes on what you thought and liked go to the model that picks them"
+          }
         }
       },
       "hosted": {
         "pkgname": "leo-books",
-        "version": "2.0.0-1",
+        "version": "2.0.1-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-books-2.0.0-1-x86_64.pkg.tar.zst",
-        "sha256": "31f3b216d353b3f290435d634268b0511071a0e0c1ec195aace5b61cdf306efc",
-        "size_bytes": 6468718
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-books-2.0.1-1-x86_64.pkg.tar.zst",
+        "sha256": "023a13a29976b052421e4c5f3e091a18fac2576ea69c53a4b1045993a35489a5",
+        "size_bytes": 6484074
       },
       "homepage": "https://github.com/TheBananaStand/leo-books"
     },
