@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-27T08:13:10Z",
+  "updated_at": "2026-12-27T08:33:49Z",
   "packages": [
     {
       "name": "agent_memory",
@@ -307,27 +307,23 @@
       "label": "Files",
       "description": "Read, write, list, and search files on the filesystem.",
       "icon": "folder",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "category": "core",
       "descriptor": {
         "entitlements": {
-          "settings_read": [
-            "package_gdrive_enabled"
-          ],
           "graph_scopes": [
             "files:read",
-            "files:write",
-            "settings:read:package_gdrive_enabled"
+            "files:write"
           ]
         }
       },
       "hosted": {
         "pkgname": "leo-files",
-        "version": "1.4.0-1",
+        "version": "2.0.0-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-files-1.4.0-1-x86_64.pkg.tar.zst",
-        "sha256": "a806013f6a16f35606125b3c7c0658bd887a47e665c284d4f59d25ef16506cbd",
-        "size_bytes": 5911663
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-files-2.0.0-1-x86_64.pkg.tar.zst",
+        "sha256": "4e74b4e891462dabe0793d079d87c066348665f50397518e33edbe30d1a3eddc",
+        "size_bytes": 6377925
       }
     },
     {
