@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-27T07:45:32Z",
+  "updated_at": "2026-12-27T07:59:53Z",
   "packages": [
     {
       "name": "agent_memory",
@@ -467,7 +467,7 @@
       "label": "Local AI",
       "description": "Local AI models for speech-to-text and embeddings.",
       "icon": "cpu-chip",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "category": "core",
       "descriptor": {
         "entitlements": {
@@ -478,11 +478,11 @@
       },
       "hosted": {
         "pkgname": "leo-local",
-        "version": "1.4.0-1",
+        "version": "2.0.0-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-local-1.4.0-1-x86_64.pkg.tar.zst",
-        "sha256": "122a92d4fcc4e1ca32b63363fc791951ad90113b9c16e6401e9ca4b72d48dc25",
-        "size_bytes": 5505900
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-local-2.0.0-1-x86_64.pkg.tar.zst",
+        "sha256": "c9fe7dee67f23fbff5f9fcb6621869786c311fa57c1eae5ddfe4d19e64f60550",
+        "size_bytes": 6127711
       }
     },
     {
