@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-27T08:33:49Z",
+  "updated_at": "2026-12-27T09:22:16Z",
   "packages": [
     {
       "name": "agent_memory",
@@ -1991,7 +1991,7 @@
       "label": "Music",
       "description": "One library across Apple Music, Spotify, YouTube and Amazon Music, with a full-screen Theater Mode.",
       "icon": "music.note",
-      "version": "1.4.0",
+      "version": "2.0.0",
       "category": "core",
       "descriptor": {
         "entitlements": {
@@ -2007,11 +2007,11 @@
       },
       "hosted": {
         "pkgname": "leo-music",
-        "version": "1.4.0-1",
+        "version": "2.0.0-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-music-1.4.0-1-x86_64.pkg.tar.zst",
-        "sha256": "993fd9d34ea9b375a1ffd6dd5fb381a0f19ba6e7f56991824d3927d83370ac7a",
-        "size_bytes": 6228117
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-music-2.0.0-1-x86_64.pkg.tar.zst",
+        "sha256": "b5c88dfdb77baf2130edfeb913c5288e5e7a704c47c33a978944fde52d587b9c",
+        "size_bytes": 6851487
       }
     },
     {
