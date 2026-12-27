@@ -2265,7 +2265,7 @@
       "label": "Books & Audiobooks",
       "description": "Log what you read and listen to, rate it, and get taste-aware suggestions.",
       "icon": "book-open",
-      "version": "1.4.0",
+      "version": "2.0.0",
       "category": "core",
       "descriptor": {
         "entitlements": {
@@ -2288,12 +2288,13 @@
       },
       "hosted": {
         "pkgname": "leo-books",
-        "version": "1.4.0-1",
+        "version": "2.0.0-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-books-1.4.0-1-x86_64.pkg.tar.zst",
-        "sha256": "498a2aae3c267c5df9bb1b188e62f15e88f12ebf1b83afba8636903a0cc117e3",
-        "size_bytes": 5963508
-      }
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-books-2.0.0-1-x86_64.pkg.tar.zst",
+        "sha256": "31f3b216d353b3f290435d634268b0511071a0e0c1ec195aace5b61cdf306efc",
+        "size_bytes": 6468718
+      },
+      "homepage": "https://github.com/TheBananaStand/leo-books"
     },
     {
       "name": "google",
