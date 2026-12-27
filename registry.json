@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-27T10:19:06Z",
+  "updated_at": "2026-12-27T10:49:46Z",
   "packages": [
     {
       "name": "agent_memory",
@@ -2162,23 +2162,24 @@
       "label": "Inbox",
       "description": "Your mail — from whichever providers are connected.",
       "icon": "envelope",
-      "version": "1.4.0",
+      "version": "2.0.0",
       "category": "core",
       "descriptor": {
         "entitlements": {
           "graph_scopes": [
             "email:read",
-            "mail:read"
+            "mail:read",
+            "email:splits:write"
           ]
         }
       },
       "hosted": {
         "pkgname": "leo-inbox",
-        "version": "1.4.0-1",
+        "version": "2.0.0-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-inbox-1.4.0-1-x86_64.pkg.tar.zst",
-        "sha256": "2b3f8b9f02a1e588084077179d3c84b253afcc68778c00cf559af454d8a4364e",
-        "size_bytes": 6067864
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-inbox-2.0.0-1-x86_64.pkg.tar.zst",
+        "sha256": "2dc9161bfad8225432fe2b16aa3209d6281a620a0da0b0d460f47c4b32a0faa4",
+        "size_bytes": 6978733
       }
     },
     {
