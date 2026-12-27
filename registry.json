@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-27T03:42:02Z",
+  "updated_at": "2026-12-27T04:48:16Z",
   "packages": [
     {
       "name": "agent_memory",
@@ -1443,7 +1443,7 @@
       "label": "Weather",
       "description": "Real-time weather and forecasts via Open-Meteo (free) or OpenWeatherMap.",
       "icon": "cloud",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "category": "package",
       "descriptor": {
         "entitlements": {
@@ -1484,11 +1484,11 @@
       },
       "hosted": {
         "pkgname": "leo-weather",
-        "version": "1.4.0-1",
+        "version": "2.0.0-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-weather-1.4.0-1-x86_64.pkg.tar.zst",
-        "sha256": "6767140949980b504af2827cb3a4e6216558398d25227e57ee83d59c8f96acfc",
-        "size_bytes": 5765049
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-weather-2.0.0-1-x86_64.pkg.tar.zst",
+        "sha256": "a98cc87f3ec12d79b029284d18cf81bf07d794a940db8600c3614f2d42179506",
+        "size_bytes": 6419286
       }
     },
     {
