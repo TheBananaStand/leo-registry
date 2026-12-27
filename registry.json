@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-27T04:48:16Z",
+  "updated_at": "2026-12-27T06:45:21Z",
   "packages": [
     {
       "name": "agent_memory",
@@ -2108,7 +2108,7 @@
       "label": "Transcript",
       "description": "Pull the transcript out of a YouTube or TikTok URL.",
       "icon": "closed-captioning",
-      "version": "1.4.0",
+      "version": "2.0.1",
       "category": "package",
       "descriptor": {
         "entitlements": {
@@ -2147,11 +2147,11 @@
       },
       "hosted": {
         "pkgname": "leo-transcript",
-        "version": "1.4.0-1",
+        "version": "2.0.1-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-transcript-1.4.0-1-x86_64.pkg.tar.zst",
-        "sha256": "7548557238df93d4e5c114ac656a90a176ca74f393cc4aaa8a5dfdf5fb229e92",
-        "size_bytes": 5511066
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-transcript-2.0.1-1-x86_64.pkg.tar.zst",
+        "sha256": "096bd8a43914eab7c635efd91552af300fb9e6fe497dd538db181623af714049",
+        "size_bytes": 6137308
       }
     },
     {
