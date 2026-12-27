@@ -1243,7 +1243,7 @@
       "label": "Piper",
       "description": "Local, offline text-to-speech using Piper.",
       "icon": "speaker-wave",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "category": "package",
       "descriptor": {
         "entitlements": {
@@ -1255,12 +1255,13 @@
       },
       "hosted": {
         "pkgname": "leo-piper",
-        "version": "1.4.0-1",
+        "version": "2.0.0-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-piper-1.4.0-1-x86_64.pkg.tar.zst",
-        "sha256": "b3d5eac45fc631bd3c6516d794de79912f62864b199fb728c1247117ac89a20a",
-        "size_bytes": 5489643
-      }
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-piper-2.0.0-1-x86_64.pkg.tar.zst",
+        "sha256": "6f659ab1ba21447c938c1969bef8b25f16c5599532f4010c092ee2d00632a0eb",
+        "size_bytes": 6104652
+      },
+      "homepage": "https://github.com/TheBananaStand/leo-piper"
     },
     {
       "name": "plaid",
