@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-27T10:55:05Z",
+  "updated_at": "2026-12-27T15:50:01Z",
   "packages": [
     {
       "name": "agent_memory",
@@ -470,7 +470,11 @@
           "settings_read": [
             "fast_inference_local_model"
           ]
-        }
+        },
+        "provides": [
+          "embeddings",
+          "stt"
+        ]
       },
       "hosted": {
         "pkgname": "leo-local",
@@ -949,7 +953,11 @@
           "graph_scopes": [
             "ai:key"
           ]
-        }
+        },
+        "provides": [
+          "embeddings",
+          "image_analysis"
+        ]
       },
       "hosted": {
         "pkgname": "leo-gemini",
@@ -1029,7 +1037,11 @@
             "ai:key",
             "gallery:write"
           ]
-        }
+        },
+        "provides": [
+          "image_gen",
+          "web_search"
+        ]
       },
       "hosted": {
         "pkgname": "leo-grok",
@@ -1079,7 +1091,10 @@
               "to": "the leo-tts service at your Service URL (this box, unless you point it elsewhere)"
             }
           ]
-        }
+        },
+        "provides": [
+          "tts"
+        ]
       },
       "hosted": {
         "pkgname": "leo-neutts",
@@ -1140,7 +1155,13 @@
             "ai:key",
             "gallery:write"
           ]
-        }
+        },
+        "provides": [
+          "tts",
+          "embeddings",
+          "image_gen",
+          "image_analysis"
+        ]
       },
       "hosted": {
         "pkgname": "leo-openai",
@@ -1250,7 +1271,10 @@
             "piper_speaker",
             "piper_voice"
           ]
-        }
+        },
+        "provides": [
+          "tts"
+        ]
       },
       "hosted": {
         "pkgname": "leo-piper",
@@ -2423,13 +2447,13 @@
       "descriptor": {
         "entitlements": {
           "settings_read": [
-            "edition"
+            "shared_scope_label"
           ],
           "graph_scopes": [
             "tasks:read",
             "tasks:write",
             "people:read",
-            "settings:read:edition"
+            "settings:read:shared_scope_label"
           ]
         }
       },
