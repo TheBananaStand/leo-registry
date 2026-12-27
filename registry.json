@@ -1065,7 +1065,7 @@
       "label": "Leo Voice (NeuTTS)",
       "description": "Local cloned-voice TTS via NeuTTS-Air on the Vulkan llama-server.",
       "icon": "speaker-wave",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "category": "package",
       "descriptor": {
         "entitlements": {
@@ -1085,12 +1085,13 @@
       },
       "hosted": {
         "pkgname": "leo-neutts",
-        "version": "1.4.0-1",
+        "version": "2.0.0-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-neutts-1.4.0-1-x86_64.pkg.tar.zst",
-        "sha256": "d177a8d18a7843d9758514ea63bf69b33b4786706206330ee77af7eea1a5be0d",
-        "size_bytes": 5481970
-      }
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-neutts-2.0.0-1-x86_64.pkg.tar.zst",
+        "sha256": "10aa5c6b9c588df3e2e87083ab3b68093a5e877c0ddc88e561fdeb3b2ae4bb2b",
+        "size_bytes": 6095993
+      },
+      "homepage": "https://github.com/TheBananaStand/leo-neutts"
     },
     {
       "name": "obsidian",
