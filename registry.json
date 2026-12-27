@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-27T06:45:21Z",
+  "updated_at": "2026-12-27T06:52:31Z",
   "packages": [
     {
       "name": "agent_memory",
@@ -2363,7 +2363,7 @@
       "label": "Print",
       "description": "Share the network's printers through Leo and keep what gets printed as knowledge.",
       "icon": "printer.fill",
-      "version": "1.4.0",
+      "version": "2.0.0",
       "category": "package",
       "descriptor": {
         "entitlements": {
@@ -2389,11 +2389,11 @@
       },
       "hosted": {
         "pkgname": "leo-print",
-        "version": "1.4.0-1",
+        "version": "2.0.0-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-print-1.4.0-1-x86_64.pkg.tar.zst",
-        "sha256": "c2e7f766ca6bceba4a8b3552c4736a33e0d4820a9d3b54709abc8163eeb4409f",
-        "size_bytes": 8619144
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-print-2.0.0-1-x86_64.pkg.tar.zst",
+        "sha256": "93fac0dce3f378ac804712b2861e23c6b3ad0defeaf486c7a8ff3a813054b2da",
+        "size_bytes": 8125843
       }
     },
     {
