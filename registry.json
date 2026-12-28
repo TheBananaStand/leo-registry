@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T18:13:36Z",
+  "updated_at": "2026-12-28T18:22:37Z",
   "packages": [
     {
       "name": "agent_memory",
@@ -2206,26 +2206,16 @@
       "label": "Memory",
       "description": "What Leo remembers from one run to the next.",
       "icon": "brain",
-      "version": "1.4.0",
+      "version": "2.0.1",
       "category": "core",
-      "descriptor": {
-        "entitlements": {
-          "settings_read": [
-            "model",
-            "model_catalog"
-          ],
-          "graph_scopes": [
-            "people:read"
-          ]
-        }
-      },
+      "descriptor": {},
       "hosted": {
         "pkgname": "leo-memory",
-        "version": "1.4.0-1",
+        "version": "2.0.1-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-memory-1.4.0-1-x86_64.pkg.tar.zst",
-        "sha256": "8b07adc6292ad161154c0e573f5da11b2af416af3a441fb2aafb80cb2a99f891",
-        "size_bytes": 6945897
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-memory-2.0.1-1-x86_64.pkg.tar.zst",
+        "sha256": "093313bd9ee1512e8e11babba8dbd95c82712d9295de3520dd4b731d935eeea4",
+        "size_bytes": 6491097
       }
     },
     {
