@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T15:13:09Z",
+  "updated_at": "2026-12-28T16:00:34Z",
   "packages": [
     {
       "name": "agent_memory",
@@ -328,7 +328,7 @@
       "label": "Finance",
       "description": "Manage financial accounts, transactions, and spending analytics.",
       "icon": "currency-dollar",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "category": "core",
       "descriptor": {
         "entitlements": {
@@ -361,11 +361,11 @@
       },
       "hosted": {
         "pkgname": "leo-finance",
-        "version": "2.0.1-1",
+        "version": "2.0.2-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-finance-2.0.1-1-x86_64.pkg.tar.zst",
-        "sha256": "73032a389c4fa03aeedfd6c94d8efd6600a3b38d6b72629ca8827b30e95af433",
-        "size_bytes": 7043965
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-finance-2.0.2-1-x86_64.pkg.tar.zst",
+        "sha256": "33e9be4d734f21fa8994167a64f83fac29f6f9303a235ae0704e8dd884d4d8c7",
+        "size_bytes": 7103342
       }
     },
     {
