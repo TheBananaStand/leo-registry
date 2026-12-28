@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T05:59:46Z",
+  "updated_at": "2026-12-28T06:23:44Z",
   "packages": [
     {
       "name": "agent_memory",
@@ -1985,7 +1985,7 @@
       "label": "Notes",
       "description": "Fast, private note-taking — great on the desktop, Apple Pencil on iPad.",
       "icon": "note.text",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "category": "core",
       "descriptor": {
         "entitlements": {
@@ -2007,11 +2007,11 @@
       },
       "hosted": {
         "pkgname": "leo-notes",
-        "version": "2.0.1-1",
+        "version": "2.0.2-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-notes-2.0.1-1-x86_64.pkg.tar.zst",
-        "sha256": "4eb39448a37ece1d3ca741ea3cb0b6e0a0a8fccf297f09fb22093f42c7a1b7e3",
-        "size_bytes": 7076787
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-notes-2.0.2-1-x86_64.pkg.tar.zst",
+        "sha256": "03793572daed421d1bf2a04c35738dde0fa0704a5213922cab9dd9d2c6e5f71c",
+        "size_bytes": 7237144
       }
     },
     {
@@ -2263,7 +2263,7 @@
       "label": "Documents",
       "description": "A word processor and your PDF library, with Sheets (a spreadsheet) alongside it.",
       "icon": "document-text",
-      "version": "2.0.3",
+      "version": "2.0.4",
       "category": "core",
       "descriptor": {
         "entitlements": {
@@ -2287,11 +2287,11 @@
       },
       "hosted": {
         "pkgname": "leo-office",
-        "version": "2.0.3-1",
+        "version": "2.0.4-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-office-2.0.3-1-x86_64.pkg.tar.zst",
-        "sha256": "6d7f8a289112304bb801a1635d3d783ca814f0e0da99f96200556a196c80a351",
-        "size_bytes": 10179695
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-office-2.0.4-1-x86_64.pkg.tar.zst",
+        "sha256": "8b3b9da85ad5e8535c207d9f94816e2aff774ffc5f5f45b6872c03e87d67e9f4",
+        "size_bytes": 10240788
       }
     },
     {
@@ -2299,7 +2299,7 @@
       "label": "Books & Audiobooks",
       "description": "Log what you read and listen to, rate it, and get taste-aware suggestions.",
       "icon": "book-open",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "category": "core",
       "descriptor": {
         "entitlements": {
@@ -2328,11 +2328,11 @@
       },
       "hosted": {
         "pkgname": "leo-books",
-        "version": "2.0.1-1",
+        "version": "2.0.2-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-books-2.0.1-1-x86_64.pkg.tar.zst",
-        "sha256": "023a13a29976b052421e4c5f3e091a18fac2576ea69c53a4b1045993a35489a5",
-        "size_bytes": 6484074
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-books-2.0.2-1-x86_64.pkg.tar.zst",
+        "sha256": "0ca86731da055422d42c1033f6ac86ddd9cf1720155d423997574f1a68b4ee5e",
+        "size_bytes": 6594017
       },
       "homepage": "https://github.com/TheBananaStand/leo-books"
     },
