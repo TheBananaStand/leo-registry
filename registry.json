@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T06:23:44Z",
+  "updated_at": "2026-12-28T06:31:22Z",
   "packages": [
     {
       "name": "agent_memory",
@@ -159,20 +159,18 @@
       "label": "Family",
       "description": "Manage family member records.",
       "icon": "users",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "category": "core",
       "descriptor": {
         "entitlements": {
           "settings_read": [
             "family_model",
             "model",
-            "openai_api_key",
             "wallpaper_provider"
           ],
           "network": [
             "amazon.com",
             "api.open-meteo.com",
-            "basemaps.cartocdn.com",
             "geocoding-api.open-meteo.com"
           ],
           "sends": [
@@ -189,13 +187,6 @@
               ],
               "purpose": "Those coordinates are sent to fetch the destination's current weather.",
               "to": "api.open-meteo.com"
-            },
-            {
-              "classes": [
-                "location"
-              ],
-              "purpose": "Drawing a vacation's route map fetches the map tiles under every stop, so the places on the route are implied by which tiles are asked for.",
-              "to": "basemaps.cartocdn.com"
             },
             {
               "classes": [
@@ -220,11 +211,17 @@
             }
           ],
           "graph_scopes": [
-            "media:read",
-            "media:write",
             "satellites:operate",
             "wallpapers:search",
-            "settings:read:wallpaper_provider"
+            "settings:read:wallpaper_provider",
+            "family:read",
+            "family:write",
+            "health:read",
+            "health:write",
+            "people:read",
+            "reminders:household",
+            "vacations:read",
+            "vacations:write"
           ],
           "satellite_capabilities": [
             "browser"
@@ -233,11 +230,11 @@
       },
       "hosted": {
         "pkgname": "leo-family",
-        "version": "1.4.0-1",
+        "version": "2.0.0-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-family-1.4.0-1-x86_64.pkg.tar.zst",
-        "sha256": "74b97d8f9bf4d3ab739f934f14ccf8b5d05346915edabe17b19764029731f46c",
-        "size_bytes": 7709772
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-family-2.0.0-1-x86_64.pkg.tar.zst",
+        "sha256": "2159f85a69455df0156a2fe0112ded2eddc9c9cc4aaabb876c8e85022af6b331",
+        "size_bytes": 7918723
       }
     },
     {
