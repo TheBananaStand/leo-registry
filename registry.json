@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T20:48:15Z",
+  "updated_at": "2026-12-30T20:58:45Z",
   "packages": [
     {
       "name": "agent_memory",
@@ -240,40 +240,28 @@
     {
       "name": "feed",
       "label": "Feed",
-      "description": "Post structured items to the user's feed.",
+      "description": "What Leo has told you, to read, answer and share.",
       "icon": "rss",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "category": "core",
       "descriptor": {
         "entitlements": {
-          "settings_read": [
-            "notification_sensitivity",
-            "oauth_public_base_url",
-            "response_style"
-          ],
           "graph_scopes": [
-            "notifications:write",
-            "push:send",
-            "releases:read",
-            "releases:write",
-            "vectors:write",
             "feed:read",
             "feed:write",
-            "notifications:read",
             "people:read",
             "media:write",
-            "media:read",
-            "settings:read:response_style"
+            "media:read"
           ]
         }
       },
       "hosted": {
         "pkgname": "leo-feed",
-        "version": "1.4.0-1",
+        "version": "2.0.0-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-feed-1.4.0-1-x86_64.pkg.tar.zst",
-        "sha256": "d2bad236c9a31150c39ea56dc1efb4f3d7cbf78325a598ad3fd0dff5f46bb8e8",
-        "size_bytes": 8362459
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-feed-2.0.0-1-x86_64.pkg.tar.zst",
+        "sha256": "5bdf914e255b40f436dc6d03059e9ca6d341d3f84d5e97c259c76a374cbdb81d",
+        "size_bytes": 7292217
       }
     },
     {
