@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T20:58:45Z",
+  "updated_at": "2026-12-30T23:14:56Z",
   "packages": [
     {
       "name": "agent_memory",
@@ -4705,6 +4705,46 @@
         "size_bytes": 7288167
       },
       "homepage": "https://github.com/TheBananaStand/leo-maker"
+    },
+    {
+      "name": "chat",
+      "label": "Chat",
+      "description": "Channels, DMs and threads for everyone on this hub — plus discussions any app can attach, and @leo in the room.",
+      "icon": "bubble.left.and.text.bubble.right.fill",
+      "version": "2.0.1",
+      "category": "core",
+      "descriptor": {
+        "entitlements": {
+          "settings_read": [
+            "chat_model"
+          ],
+          "graph_scopes": [
+            "notifications:write",
+            "people:read",
+            "push:send",
+            "surfaces:refresh",
+            "turns:ask"
+          ],
+          "sends": [
+            {
+              "classes": [
+                "prompts",
+                "conversations"
+              ],
+              "purpose": "When somebody types @leo, the thread it was asked in — names and messages — is sent to the model so Leo can answer. Nothing leaves for a message that does not mention Leo.",
+              "to": "the AI model provider configured for Leo (Anthropic by default)"
+            }
+          ]
+        }
+      },
+      "hosted": {
+        "pkgname": "leo-chat",
+        "version": "2.0.1-1",
+        "arch": "x86_64",
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-chat-2.0.1-1-x86_64.pkg.tar.zst",
+        "sha256": "1c4c3538b9c2a47e7f5f30a9d3b16f5e620c78f9bb958d3baa82eaffd8de643f",
+        "size_bytes": 6980772
+      }
     }
   ]
 }
