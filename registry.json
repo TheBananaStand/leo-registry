@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T18:22:37Z",
+  "updated_at": "2026-12-30T14:25:06Z",
   "packages": [
     {
       "name": "agent_memory",
@@ -2484,64 +2484,45 @@
     {
       "name": "apple",
       "label": "Apple",
-      "description": "Apple ecosystem: Calendar, Reminders, iOS push, macOS bridge, and TestFlight.",
+      "description": "Calendar, Reminders, Photos and TestFlight.",
       "icon": "apple",
-      "version": "1.4.0",
+      "version": "2.0.1",
       "category": "core",
       "descriptor": {
         "entitlements": {
           "settings_read": [
             "apns_bundle_id",
-            "apns_key_id",
-            "apns_key_path",
-            "apns_relay_secret",
-            "apns_relay_url",
-            "apns_sandbox",
             "apns_team_id",
             "apple_calendar",
-            "apple_mac",
             "apple_reminders",
             "apple_testflight",
             "asc_issuer_id",
             "asc_key_id",
-            "hub_relay_secret",
             "mac_host",
             "mac_password",
-            "mac_port",
-            "mac_user",
-            "notification_sensitivity",
-            "push_relay_url"
+            "mac_user"
           ],
           "graph_scopes": [
             "calendar:read",
             "calendar:share",
             "calendar:write",
-            "notifications:read",
-            "people:read",
             "photos:read",
             "reminders:read",
             "reminders:share",
             "reminders:write",
-            "satellites:operate",
             "satellites:read",
             "testflight:read",
             "testflight:write"
-          ],
-          "satellite_capabilities": [
-            "browser",
-            "maps",
-            "simulator",
-            "ui"
           ]
         }
       },
       "hosted": {
         "pkgname": "leo-apple",
-        "version": "1.4.0-1",
+        "version": "2.0.1-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-apple-1.4.0-1-x86_64.pkg.tar.zst",
-        "sha256": "b8193f11df8bb59efa6aaefd2b297de2f0891e57e758457a4b2424577d940c57",
-        "size_bytes": 7795728
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-apple-2.0.1-1-x86_64.pkg.tar.zst",
+        "sha256": "4e82cbe7d7ea65796e15bbdc6066d6753f271c4ba5e58b0dd860e9ba1b603108",
+        "size_bytes": 7308081
       }
     },
     {
