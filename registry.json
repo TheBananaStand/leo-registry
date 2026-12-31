@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T23:14:56Z",
+  "updated_at": "2026-12-30T23:41:03Z",
   "packages": [
     {
       "name": "agent_memory",
@@ -4744,6 +4744,52 @@
         "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-chat-2.0.1-1-x86_64.pkg.tar.zst",
         "sha256": "1c4c3538b9c2a47e7f5f30a9d3b16f5e620c78f9bb958d3baa82eaffd8de643f",
         "size_bytes": 6980772
+      }
+    },
+    {
+      "name": "dashboards",
+      "label": "Dashboards",
+      "description": "Live dashboards built from your data — ask Leo for one, publish it to the hub and its screens.",
+      "icon": "rectangle.3.group",
+      "version": "2.0.0",
+      "category": "core",
+      "descriptor": {
+        "entitlements": {
+          "graph_scopes": [
+            "hub_tools:look_up",
+            "hub_tools:read",
+            "people:read",
+            "surfaces:refresh",
+            "surfaces:send",
+            "tasks:read",
+            "tasks:write"
+          ],
+          "sends": [
+            {
+              "classes": [
+                "prompts",
+                "calendar",
+                "mail",
+                "financial",
+                "home_state",
+                "location"
+              ],
+              "purpose": "When you make a dashboard from the Dashboards screen, Leo builds it in the background: what you asked for, and what the tools it tries as sources answer, go to the model that writes the page. Only tools this hub's admin vouched for as reads can be sources. Showing a dashboard sends nothing.",
+              "to": "the model provider this hub routes inference to"
+            }
+          ],
+          "settings_read": [
+            "dashboards_read_tools"
+          ]
+        }
+      },
+      "hosted": {
+        "pkgname": "leo-dashboards",
+        "version": "2.0.0-1",
+        "arch": "x86_64",
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-dashboards-2.0.0-1-x86_64.pkg.tar.zst",
+        "sha256": "2276244c5af1390d723ce45d3dda1e0f2ecbfc81e767b31d0f6208efea135a03",
+        "size_bytes": 8144443
       }
     }
   ]
