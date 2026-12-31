@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T07:28:55Z",
+  "updated_at": "2026-12-31T07:33:57Z",
   "packages": [
     {
       "name": "agent_memory",
@@ -4711,7 +4711,7 @@
       "label": "Chat",
       "description": "Channels, DMs and threads for everyone on this hub — plus discussions any app can attach, and @leo in the room.",
       "icon": "bubble.left.and.text.bubble.right.fill",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "category": "core",
       "descriptor": {
         "entitlements": {
@@ -4739,11 +4739,11 @@
       },
       "hosted": {
         "pkgname": "leo-chat",
-        "version": "2.0.1-1",
+        "version": "2.0.2-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-chat-2.0.1-1-x86_64.pkg.tar.zst",
-        "sha256": "1c4c3538b9c2a47e7f5f30a9d3b16f5e620c78f9bb958d3baa82eaffd8de643f",
-        "size_bytes": 6980772
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-chat-2.0.2-1-x86_64.pkg.tar.zst",
+        "sha256": "19c26b4ee3ccab514676ba5bfb5a52b16b357591836d0598399d95294da764c1",
+        "size_bytes": 7052002
       }
     },
     {
