@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T23:41:03Z",
+  "updated_at": "2026-12-31T07:28:55Z",
   "packages": [
     {
       "name": "agent_memory",
@@ -2446,7 +2446,7 @@
       "label": "Flow",
       "description": "Workflows that run the same way every time — a graph of Leo's own tools, executed step by step, with every run written down.",
       "icon": "point.3.filled.connected.trianglepath.dotted",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "category": "core",
       "descriptor": {
         "entitlements": {
@@ -2462,11 +2462,11 @@
       },
       "hosted": {
         "pkgname": "leo-flow",
-        "version": "2.0.0-1",
+        "version": "2.0.1-1",
         "arch": "x86_64",
-        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-flow-2.0.0-1-x86_64.pkg.tar.zst",
-        "sha256": "fae19bb546c9cb48a1c09f49ba7ec413150c910dba0609c4c64fd9878e562da1",
-        "size_bytes": 8122490
+        "url": "https://github.com/TheBananaStand/leo-release/releases/download/packages/leo-flow-2.0.1-1-x86_64.pkg.tar.zst",
+        "sha256": "419f8eed70d2c8724c828f6b5d6c6a46e8ad782532918eae0101c1a70c8d311e",
+        "size_bytes": 8319234
       }
     },
     {
